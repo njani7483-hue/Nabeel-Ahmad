@@ -1,0 +1,7 @@
+{
+  "name": "PixelPerfect",
+  "description": "Professional Photo Enhancer & Editor. Crop, Draw, Magic Remove/Add, and Upscaling.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
